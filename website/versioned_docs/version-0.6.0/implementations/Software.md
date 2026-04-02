@@ -27,7 +27,9 @@ Summary list of software products and status of implementation. Scope defines th
 | [Health LOQ](#health-loq) |Health LOQ Document protection, Product Origin, Compliance dashboard| VCP, DPP, DTE, DCC, IDR, DAC, SVC| planned|
 | [SIMBA Chain](#simba-chain)| SIMBA Ensure | VCP, DPP, DFR, DTE, DCC, IDR, DAC| planned| 
 | [K4 Security](#k4-security)| KS Digital Product passport, KS Product Trust Service| VCP, DPP, DTE, DCC. IDR, DAC| planned|
-
+| [Wholechain](#wholechain)                                         | Wholechain                               | VCP, DPP, DTE, DCC, DFR, IDR, DIA, DAC, SVC | planned   |
+| [Reeco](#reeco)                                                   | Reeco DPP Platform                       | DPP, DCC                                    | active    |
+ 
 ## Implementation Details
 
 ### [UNCEFACT](https://unece.org/trade/uncefact)
@@ -366,3 +368,50 @@ SIMBA chain is a participant in
 | Product Name & version   | Description   | UNTP Scope & versions    | Implementation Test Report |
 | ------ | ------------- | ----------- | ------------ |
 | [KS Product Trust Service](https://dpp.globalwallet.kr/) |KSDID PTS is a supply chain traceability software/service that provides a platform for business to create and manage Digital product passports (DPPs)| VCP, DPP, DTE, DCC. IDR, DAC - v0.5, v1.0 | TBA |
+
+### [Wholechain](https://wholechain.com/)
+
+- UNTP commitment made on: 21-Aug-2025
+- Registration Country: USA
+- Operating Countries: Global
+
+| Logo     | Implementation Statement      |
+| ------ | --------- |
+| ![Logo](/img/implementations/wholechain/logo.png) | Wholechain® is a supply chain traceability solution that tracks products from raw materials to finished goods. Built around global data standards such as GS1 and GDST (Global Dialogue on Seafood Traceability), Wholechain connects data across complex supply networks, helping businesses meet compliance requirements, enhance operational efficiency, and build consumer trust. Our platform supports both serialized and batch/lot-level traceability, and includes features for consumer transparency, labeling, and a soon-to-be-launched intelligence tool to provide actionable supply chain insights. Wholechain is committed to UNTP implementation as it aligns with our focus on interoperable data standards as well as our ongoing collaborations with other UN agencies.|
+
+
+
+#### Product Information
+
+| Product Name & version   | Description   | UNTP Scope & versions    | Implementation Test Report |
+| ------ | ------------- | ----------- | ------------ |
+| [Wholechain Platform](https://wholechain.com/) |Wholechain® collects and connects data across global supply chains, giving businesses the insights to manage risk, improve efficiency, and enable consumers to make more informed choices.| VCP, DPP, DTE, DCC, DFR, IDR, DIA, DAC, SVC - v0.6, v1.0 | TBA |
+
+#### Industry Focus
+
+| Industry Sector                   | Process focus        | UNTP Usage    |
+| --------------------------------- | -------------------- | ------------- |
+| Agriculture, Critical Minerals, Textiles, Food Products, Cosmetics, Automotive, Batteries | Supply chain traceability | VCP, DPP, DTE, DCC, DFR, IDR, DIA, DAC, SVC  |
+
+### [Reeco](https://portal.reeco.eco) {#reeco}
+
+* UNTP commitment made on: 2026-03-28
+* Registration Country: Italy
+* Operating Countries: EU (textile sector)
+* Participate in pre-release UNTP Pilots? : Yes
+
+| Logo | Implementation Statement |
+| --- | --- |
+| | Reeco implements UNTP DPP and DCC to bridge the gap between per-kg Transaction Certificate certification (GRS, GOTS, OCS, RCS) and the per-garment declarations required by ESPR. The platform applies a gram-per-garment mass balance verification that is enforced as a hard block on DPP emission. This gap was formally documented in the CIRPASS-2 stakeholder survey (contribution ID: bb6997ac). Reeco is an Expert Member of CIRPASS-2 EWG1, EWG3, EWG5. |
+
+#### Product Information
+
+| Product Name & version | Description | UNTP Scope & versions | Implementation Test Report |
+| --- | --- | --- | --- |
+| [Reeco DPP Platform](https://portal.reeco.eco) | SaaS platform for EU textile DPP compliance, TC verification, and supply chain traceability. Integrates CIRPASS-2 dppvalidator. | DPP, DCC - v0.6.1 | [Test Report v1.0](https://raw.githubusercontent.com/halleluiaman-ux/reeco-untp/main/test-report/REECO_UNTP_TEST_REPORT_v1.0.md) |
+
+#### Industry Focus
+
+| Industry Sector | Process focus | UNTP Usage |
+| --- | --- | --- |
+| Textiles (HS 50–63) | DPP emission, TC verification, mass balance g/garment | DPP, DCC |
